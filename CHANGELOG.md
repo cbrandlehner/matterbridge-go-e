@@ -4,6 +4,17 @@ All notable changes to this project are documented in this file.
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-12-01
+
+### Security
+
+- Development dependencies updated for published advisories. Runtime dependencies are unchanged.
+  - `cross-spawn` 7.1.2 (GHSA-ghv9-86vm-4v8m)
+  - `handlebars` 4.7.10 (GHSA-8r5x-fm3f-whwj, GHSA-p8wg-vrv2-v86f, GHSA-xw65-4hp5-5hc7)
+  - Vite 8.4.0, Vitest and `@vitest/coverage-v8` 5.1.2
+  - `browserslist` 4.29.6, `source-map-js` 1.3.0
+  - `brace-expansion` 2.1.8 and 5.1.2, `glob` 14.0.7, `minimatch` 11.0.10
+
 ## [0.1.5] - 2026-09-12
 
 ### Added
